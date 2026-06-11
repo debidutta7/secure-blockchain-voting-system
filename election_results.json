@@ -1,0 +1,48 @@
+{
+    "voted_voters_log": [
+        "Voter_001",
+        "Voter_002",
+        "Voter_003"
+    ],
+    "ballot_boxes": {
+        "Candidate_A": [
+            {
+                "index": 0,
+                "timestamp": 1781201458.4781961,
+                "vote_data": "Genesis Block: Candidate_A Ledger Initialized",
+                "previous_hash": "0",
+                "hash": "6cb2691568bede8e26426ecfc69f12e8cd553965fb2e5ba6f6414bdf108aab67"
+            },
+            {
+                "index": 1,
+                "timestamp": 1781201458.501285,
+                "vote_data": "Valid Vote cast by Voter_001",
+                "previous_hash": "6cb2691568bede8e26426ecfc69f12e8cd553965fb2e5ba6f6414bdf108aab67",
+                "hash": "4d999675f033a4a109299173723031ce9bc8366eb4ee26fad74103a258270ab5"
+            },
+            {
+                "index": 2,
+                "timestamp": 1781201458.509359,
+                "vote_data": "Valid Vote cast by Voter_003",
+                "previous_hash": "4d999675f033a4a109299173723031ce9bc8366eb4ee26fad74103a258270ab5",
+                "hash": "0dc180c6527f810c77bc8c27ee6cfacfce40198d7ad020c4c369be5c25ad3f6c"
+            }
+        ],
+        "Candidate_B": [
+            {
+                "index": 0,
+                "timestamp": 1781201458.4872346,
+                "vote_data": "Genesis Block: Candidate_B Ledger Initialized",
+                "previous_hash": "0",
+                "hash": "62088317dcc60b5c25eb5706d2bf49ad36baa63dc48542fa8c5d6bef42a7b460"
+            },
+            {
+                "index": 1,
+                "timestamp": 1781201458.5033364,
+                "vote_data": "Valid Vote cast by Voter_002",
+                "previous_hash": "62088317dcc60b5c25eb5706d2bf49ad36baa63dc48542fa8c5d6bef42a7b460",
+                "hash": "8800164e70ac454a73eebc70bcea14b3e46af39d1f8e989a67ced9989fffe88e"
+            }
+        ]
+    }
+}
